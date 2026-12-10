@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>League of Legends — Ezreal: Nhà Thám Hiểm</title>
+  <link rel="stylesheet" href="lol.css" />
+</head>
+<body>
+
+  <!-- ==================== CHAMPION SELECT (EZREAL FIRST) ==================== -->
+  <section id="champSelect">
+    <header class="cs-topbar">
+      <div class="cs-brand">
+        <div class="cs-logo">L</div>
+        <div class="cs-title">
+          <h1>League of Legends — Web Arena</h1>
+          <p>Summoner's Rift Mid Lane · Hình ảnh chính thức &amp; Sprite nhân vật</p>
+        </div>
+      </div>
+      <div class="cs-badge">TƯỚNG ĐẦU TIÊN: EZREAL</div>
+    </header>
+
+    <div class="cs-main">
+      <aside class="cs-roster">
+        <div class="cs-section-label">Chọn Tướng (1/4 Mở Khóa)</div>
+        <div class="champ-grid">
+          <div class="champ-card active" data-champ="ezreal">
+            <span class="champ-tag">SẴN SÀNG</span>
+            <img src="https://ddragon.leagueoflegends.com/cdn/14.24.1/img/champion/Ezreal.png" alt="Ezreal" onerror="this.src='assets/ezreal.png'" />
+            <div class="name">Ezreal</div>
+            <div class="role">Xạ Thủ · Phép Thuật</div>
+          </div>
+
+          <div class="champ-card locked" title="Sắp ra mắt">
+            <span class="champ-tag">KHÓA</span>
+            <img src="https://ddragon.leagueoflegends.com/cdn/14.24.1/img/champion/Lux.png" alt="Lux" onerror="this.style.opacity='0.2'" />
+            <div class="name">Lux</div>
+            <div class="role">Pháp Sư · Sắp ra mắt</div>
+          </div>
+
+          <div class="champ-card locked" title="Sắp ra mắt">
+            <span class="champ-tag">KHÓA</span>
+            <img src="https://ddragon.leagueoflegends.com/cdn/14.24.1/img/champion/Yasuo.png" alt="Yasuo" onerror="this.style.opacity='0.2'" />
+            <div class="name">Yasuo</div>
+            <div class="role">Đấu Sĩ · Sắp ra mắt</div>
+          </div>
+
+          <div class="champ-card locked" title="Sắp ra mắt">
+            <span class="champ-tag">KHÓA</span>
+            <img src="https://ddragon.leagueoflegends.com/cdn/14.24.1/img/champion/Ahri.png" alt="Ahri" onerror="this.style.opacity='0.2'" />
+            <div class="name">Ahri</div>
+            <div class="role">Sát Thủ · Sắp ra mắt</div>
+          </div>
+        </div>
+
+        <div class="cs-controls-box">
+          <strong>Điều khiển chuẩn LMHT:</strong><br />
+          • <strong>Chuột phải</strong> hoặc <strong>Phím Mũi Tên</strong>: Di chuyển Ezreal<br />
+          • <strong>S</strong>: Dừng tướng ngay lập tức · <strong>Chuột trái / A</strong>: Đánh thường<br />
+          • <strong>Q / W / E / R</strong>: Tung chiêu hướng về con trỏ chuột<br />
+          • <strong>D</strong>: Hồi Máu · <strong>F</strong>: Tốc Biến · <strong>B</strong>: Cửa Hàng<br />
+          • <strong>Giữ Space</strong>: Khóa camera về Ezreal · <strong>Y</strong>: Bật/Tắt Khóa Cam
+        </div>
+      </aside>
+
+      <main class="cs-spotlight">
+        <div class="spotlight-banner">
+          <img class="spotlight-sprite" src="assets/ezreal.png" alt="Ezreal Sprite" />
+          <div class="spotlight-meta">
+            <h2>EZREAL</h2>
+            <div class="subtitle">Nhà Thám Hiểm · Piltover</div>
+            <p class="lore">
+              Sở hữu Găng Tay Cổ Học Ne'Zuk đầy ma thuật, Ezreal là xạ thủ cơ động bậc nhất Đấu Trường Công Lý — phối hợp cùng đợt lính xanh đẩy đường giữa, cấu rỉa từ xa bằng Phát Bắn Thần Bí và kết liễu bằng Cung Ánh Sáng.
+            </p>
+          </div>
+        </div>
+
+        <div class="stat-bars">
+          <div class="stat-pill">
+            <span>Sát thương: 8.5/10</span>
+            <div class="stat-meter"><i style="width: 85%"></i></div>
+          </div>
+          <div class="stat-pill">
+            <span>Cơ động: 9/10</span>
+            <div class="stat-meter"><i style="width: 90%"></i></div>
+          </div>
+          <div class="stat-pill">
+            <span>Cấu rỉa tầm xa: 9.5/10</span>
+            <div class="stat-meter"><i style="width: 95%"></i></div>
+          </div>
+          <div class="stat-pill">
+            <span>Độ khó: 7/10</span>
+            <div class="stat-meter"><i style="width: 70%"></i></div>
+          </div>
+        </div>
+
+        <div class="cs-section-label">Bộ Kỹ Năng Chính Thức Của Ezreal</div>
+        <div class="skills-preview">
+          <div class="skill-card">
+            <div class="skill-card-head">
+              <img src="https://ddragon.leagueoflegends.com/cdn/14.24.1/img/passive/Ezreal_RisingSpellForce.png" alt="Passive" onerror="this.style.display='none'" />
+              <span class="key passive">Nội Tại</span>
+            </div>
+            <h4>Pháp Lực Gia Tăng</h4>
+            <p>Chiêu trúng đích tăng 10% Tốc Độ Đánh (tối đa 5 cộng dồn).</p>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card-head">
+              <img src="https://ddragon.leagueoflegends.com/cdn/14.24.1/img/spell/EzrealQ.png" alt="Q" onerror="this.style.display='none'" />
+              <span class="key">Q</span>
+            </div>
+            <h4>Phát Bắn Thần Bí</h4>
+            <p>Bắn tia năng lượng, giảm 1.5s hồi chiêu mọi kỹ năng khi trúng.</p>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card-head">
+              <img src="https://ddragon.leagueoflegends.com/cdn/14.24.1/img/spell/EzrealW.png" alt="W" onerror="this.style.display='none'" />
+              <span class="key">W</span>
+            </div>
+            <h4>Tinh Hoa Tuôn Chảy</h4>
+            <p>Gắn ấn lên tướng/trụ; đánh trúng kích nổ sát thương và hồi Mana.</p>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card-head">
+              <img src="https://ddragon.leagueoflegends.com/cdn/14.24.1/img/spell/EzrealE.png" alt="E" onerror="this.style.display='none'" />
+              <span class="key">E</span>
+            </div>
+            <h4>Dịch Chuyển Cổ Học</h4>
+            <p>Dịch chuyển về con trỏ và bắn tia tự tìm vào mục tiêu ưu tiên.</p>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card-head">
+              <img src="https://ddragon.leagueoflegends.com/cdn/14.24.1/img/spell/EzrealR.png" alt="R" onerror="this.style.display='none'" />
+              <span class="key">R</span>
+            </div>
+            <h4>Cung Ánh Sáng</h4>
+            <p>Vận lực tung sóng ánh sáng khổng lồ xuyên toàn bản đồ.</p>
+          </div>
+        </div>
+
+        <div class="cs-footer">
+          <div class="mode-select">
+            <label for="difficultySelect">Độ khó AI:</label>
+            <select id="difficultySelect">
+              <option value="normal" selected>Thường (Khuyên dùng)</option>
+              <option value="hard">Cao Thủ (Tướng địch hung hãn)</option>
+            </select>
+          </div>
+          <button id="startMatchBtn" class="btn-play" type="button">Vào Trận Ngay</button>
+        </div>
+      </main>
+    </div>
+  </section>
+
+  <!-- ==================== IN-GAME ARENA ==================== -->
+  <div id="gameContainer">
+    <canvas id="gameCanvas"></canvas>
+
+    <div class="top-actions">
+      <button id="shopToggleBtn" class="hud-chip-btn" type="button">🛒 Cửa Hàng (B)</button>
+      <button id="camLockBtn" class="hud-chip-btn" type="button">🎥 Khóa Cam (Y): BẬT</button>
+      <button id="muteBtn" class="hud-chip-btn" type="button">🔊 Âm Thanh</button>
+      <button id="backSelectBtn" class="hud-chip-btn" type="button">↩ Chọn Tướng</button>
+    </div>
+
+    <div class="top-scoreboard">
+      <div class="sb-item sb-kda" title="Hạ gục / Bị hạ">⚔ <span id="sbKills">0</span>/<span id="sbDeaths">0</span></div>
+      <div class="sb-item sb-cs" title="Lính đã ăn">🌾 <span id="sbCs">0</span></div>
+      <div class="sb-item sb-gold" title="Vàng">🪙 <span id="sbGold">500</span>g</div>
+      <div class="sb-item sb-wave">Đợt <span id="sbWave">1</span></div>
+      <div class="sb-item sb-time" id="sbTime">00:00</div>
+    </div>
+
+    <div id="announcerBanner">FIRST BLOOD!</div>
+    <div id="skillTooltip"></div>
+
+    <div class="bottom-hud">
+      <div class="hud-panel champ-hud-left">
+        <div class="portrait-wrap">
+          <img id="hudPortraitImg" src="https://ddragon.leagueoflegends.com/cdn/14.24.1/img/champion/Ezreal.png" alt="Ezreal" onerror="this.src='assets/ezreal.png'" />
+          <span class="level-badge" id="hudLevel">1</span>
+        </div>
+        <div class="mini-stats">
+          <span>AD: <b id="statAd">65</b></span>
+          <span>AP: <b id="statAp">0</b></span>
+          <span>AS: <b id="statAs">0.68</b></span>
+          <span>Haste: <b id="statCdr">0</b></span>
+          <span>MS: <b id="statMs">335</b></span>
+          <span>Kiếm Phép: <b id="statSpellblade">Không</b></span>
+        </div>
+      </div>
+
+      <div class="hud-panel hud-center">
+        <div class="buff-row">
+          <div class="passive-badge">
+            <img src="https://ddragon.leagueoflegends.com/cdn/14.24.1/img/passive/Ezreal_RisingSpellForce.png" alt="P" onerror="this.style.display='none'" />
+            <span id="passiveText">Nội Tại: 0/5 (+0% AS)</span>
+          </div>
+          <span id="spellbladeBadge" style="color:#38bdf8; display:none;">✦ Kiếm Phép!</span>
+          <span id="fountainBadge" style="color:#4ade80; display:none;">✚ Bệ Đá Cổ</span>
+          <span id="aggroBadge" style="color:#f87171; font-weight:800; display:none;">⚠ TRỤ ĐỊCH NHẮM BẠN!</span>
+        </div>
+
+        <div class="skills-row">
+          <div class="skill-slot" data-skill="Q">
+            <img class="skill-img" src="https://ddragon.leagueoflegends.com/cdn/14.24.1/img/spell/EzrealQ.png" alt="Q" onerror="this.style.display='none'" />
+            <span class="mana-cost">28</span>
+            <span class="hotkey">Q</span>
+            <div class="cd-overlay"></div>
+          </div>
+          <div class="skill-slot" data-skill="W">
+            <img class="skill-img" src="https://ddragon.leagueoflegends.com/cdn/14.24.1/img/spell/EzrealW.png" alt="W" onerror="this.style.display='none'" />
+            <span class="mana-cost">50</span>
+            <span class="hotkey">W</span>
+            <div class="cd-overlay"></div>
+          </div>
+          <div class="skill-slot" data-skill="E">
+            <img class="skill-img" src="https://ddragon.leagueoflegends.com/cdn/14.24.1/img/spell/EzrealE.png" alt="E" onerror="this.style.display='none'" />
+            <span class="mana-cost">90</span>
+            <span class="hotkey">E</span>
+            <div class="cd-overlay"></div>
+          </div>
+          <div class="skill-slot" data-skill="R">
+            <img class="skill-img" src="https://ddragon.leagueoflegends.com/cdn/14.24.1/img/spell/EzrealR.png" alt="R" onerror="this.style.display='none'" />
+            <span class="mana-cost">100</span>
+            <span class="hotkey">R</span>
+            <div class="cd-overlay"></div>
+          </div>
+
+          <div class="skill-divider"></div>
+
+          <div class="skill-slot summoner" data-skill="D">
+            <img class="skill-img" src="https://ddragon.leagueoflegends.com/cdn/14.24.1/img/spell/SummonerHeal.png" alt="Heal" onerror="this.style.display='none'" />
+            <span class="hotkey">D</span>
+            <div class="cd-overlay"></div>
+          </div>
+          <div class="skill-slot summoner" data-skill="F">
+            <img class="skill-img" src="https://ddragon.leagueoflegends.com/cdn/14.24.1/img/spell/SummonerFlash.png" alt="Flash" onerror="this.style.display='none'" />
+            <span class="hotkey">F</span>
+            <div class="cd-overlay"></div>
+          </div>
+        </div>
+
+        <div class="bars-stack">
+          <div class="bar-track">
+            <div class="bar-fill hp" id="hpFill" style="width: 100%"></div>
+            <div class="bar-text" id="hpText">620 / 620</div>
+          </div>
+          <div class="bar-track">
+            <div class="bar-fill mana" id="manaFill" style="width: 100%"></div>
+            <div class="bar-text" id="manaText">375 / 375</div>
+          </div>
+          <div class="bar-track xp">
+            <div class="bar-fill xp" id="xpFill" style="width: 0%"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hud-panel items-panel">
+        <div class="items-grid" id="itemsGrid">
+          <div class="item-slot"></div>
+          <div class="item-slot"></div>
+          <div class="item-slot"></div>
+          <div class="item-slot"></div>
+          <div class="item-slot"></div>
+          <div class="item-slot"></div>
+        </div>
+        <button id="hudShopBtn" class="shop-btn-inline" type="button">Mua Đồ (B)</button>
+      </div>
+    </div>
+
+    <div class="hud-panel minimap-wrap">
+      <canvas id="minimapCanvas" width="176" height="110"></canvas>
+    </div>
+  </div>
+
+  <!-- ==================== SHOP MODAL ==================== -->
+  <div id="shopModal" class="modal-backdrop">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3>🛒 Cửa Hàng Trang Bị — Vàng: <span id="shopGold" style="color:#facc15;">500</span>g</h3>
+        <button id="closeShopBtn" class="modal-close" type="button">✕</button>
+      </div>
+      <div class="shop-grid" id="shopGrid"></div>
+    </div>
+  </div>
+
+  <!-- ==================== VICTORY / DEFEAT MODAL ==================== -->
+  <div id="endgameModal" class="modal-backdrop">
+    <div class="modal-box endgame-box" id="endgameBox">
+      <h2 id="endgameTitle">VICTORY</h2>
+      <p id="endgameDesc" style="color:#cbd5e1; font-size:14px;">Bạn đã phá hủy Nhà Chính đối phương!</p>
+      <div class="endgame-stats" id="endgameStats"></div>
+      <button id="playAgainBtn" class="btn-play" type="button">Chơi Lại</button>
+    </div>
+  </div>
+
+  <script src="lol.js"></script>
+</body>
+</html>
